@@ -339,7 +339,20 @@ function App() {
             {tracks.length > 0 && <div className="library-footer"><span>Mostrando {visibleTracks.length} de {tracks.length} canciones</span><button type="button" onClick={() => { tracks.forEach((track) => { URL.revokeObjectURL(track.url); objectUrlsRef.current.delete(track.url) }); setTracks([]); setActiveTrackId(null); setIsPlaying(false); setNotice('Biblioteca vaciada.') }}>Vaciar biblioteca</button></div>}
           </section>
 
-          <footer className="page-footer"><span>SONORA · TU MÚSICA, SIEMPRE CERCA</span><span>ARCHIVOS LOCALES · SIN SUBIDAS</span></footer>
+          <footer className="page-footer">
+            <div className="footer-brand">
+              <span>SONORA · TU MÚSICA, SIEMPRE CERCA</span>
+              <span>ARCHIVOS LOCALES · SIN SUBIDAS</span>
+              <small>© 2026 Guido · Sonora</small>
+            </div>
+            <aside className="support-box" aria-label="Apoyar el proyecto">
+              <div className="support-copy">
+                <span>☕ Apoyar proyecto ☕</span>
+                <strong>Alias: Guido-87.mp</strong>
+              </div>
+              <a href="https://mercadopago.com.ar" target="_blank" rel="noopener noreferrer" className="support-link">Colaborar con Mercado Pago <span aria-hidden="true">↗</span></a>
+            </aside>
+          </footer>
         </div>
       </main>
 
