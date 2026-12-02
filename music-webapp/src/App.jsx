@@ -287,7 +287,7 @@ function App() {
                 <button className="button-primary" type="button" onClick={() => fileInputRef.current?.click()}><Icon name="plus" size={18} />Añadir canciones</button>
                 <button className="button-secondary" type="button" onClick={() => folderInputRef.current?.click()}><Icon name="folder" size={17} />Elegir carpeta</button>
               </div>
-              <div className="privacy-note"><span className="privacy-dot" />Tus archivos se reproducen localmente y no se suben.</div>
+              <div className="privacy-note"><span className="privacy-dot" />Tus archivos se reproducen localmente y no se suben. Al elegir una carpeta, solo se importan sus archivos de audio.</div>
             </div>
             <div className="hero-art" aria-hidden="true">
               <div className="hero-orbit orbit-one" /><div className="hero-orbit orbit-two" />
@@ -310,7 +310,7 @@ function App() {
                 <h3>Tu biblioteca empieza acá</h3>
                 <p>Importá archivos de audio o arrastralos a esta ventana para escucharlos.</p>
                 <button className="empty-link" type="button" onClick={() => fileInputRef.current?.click()}>Elegir archivos <span>→</span></button>
-                <div className="format-hint">MP3 · FLAC · WAV · M4A · OGG y otros formatos compatibles</div>
+                <div className="format-hint">Solo se importan audios: MP3 · FLAC · WAV · M4A · OGG y otros formatos compatibles</div>
                 <div className="format-hint streaming-hint">Las descargas protegidas de Spotify no se pueden abrir en este reproductor.</div>
               </div>
             ) : visibleTracks.length ? (
