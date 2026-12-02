@@ -1,0 +1,4 @@
+schema: spec-driven
+created: 2026-12-02
+goal: Permitir importar y reproducir archivos locales con cola, búsqueda y
+  controles básicos.
